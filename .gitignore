@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Dataset
+visdrone-dataset.zip
+VisDrone_Dataset/
